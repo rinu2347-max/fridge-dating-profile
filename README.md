@@ -7,9 +7,9 @@
 A one-line dating profile written by the fridge, the only witness to the
 owner's real habits (max 240 characters):
 
-> Written by his fridge, under oath: buys kale like a new person every Monday, eats cheese at 2 AM in my light, and keeps leftovers until they need names. Swipe right if you cook - he's in a committed relationship with takeout.
+> Testimony from his fridge: buys kale every Monday, owns 9 hot sauces, keeps yogurt expired in March and a lemon rent-free since summer; opens me at 2 AM for cheese, not feelings. Swipe right if you'll cook - takeout has a key.
 
-The entry is 225/240 characters. Run with `python3 main.py`; it validates
+The entry is 226/240 characters. Run with `python3 main.py`; it validates
 `entry.txt` (one line, at most 240 characters), writes it to
 `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), reads it back to
 verify, and prints exactly one line: the profile itself.
